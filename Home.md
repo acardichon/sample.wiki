@@ -1,4 +1,4 @@
-![image](tech writing def.png)
+![image](tech writing def.jpg)
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
