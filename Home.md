@@ -17,6 +17,8 @@ Here is my text.
 
 ## Heading 2 
 
+Enjoy the holiday break -from ilcs.png
+
 ### Welcome to wiki
 
 Welcome to the sample wiki!
