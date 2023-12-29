@@ -1,4 +1,4 @@
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://media.licdn.com/dms/image/D5612AQGWBsFTJfeQLg/article-cover_image-shrink_720_1280/0/1691854452334?e=2147483647&v=beta&t=fgUqhmhp-nyhRuND10NUNpTdt3o6awR3X6_3XFqZsYA)
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
