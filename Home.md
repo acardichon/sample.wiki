@@ -1,4 +1,4 @@
-[image](https://github.com/acardichon/sample/blob/8016ca0b24ee240f1200b894606b2e8f176ccbac/tech%20writing%20def.jpg)
+![image](https://github.com/acardichon/sample/blob/8016ca0b24ee240f1200b894606b2e8f176ccbac/tech%20writing%20def.jpg)
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 # Table of Contents
