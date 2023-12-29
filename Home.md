@@ -1,4 +1,4 @@
-![image](tech writing def.jpg)
+![image](https://github.com/acardichon/sample/blob/8016ca0b24ee240f1200b894606b2e8f176ccbac/tech%20writing%20def.jpg)
 
 # Table of Contents
 1. [My Topic Title](#Heading-1)
