@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#welcome-to-wiki)
+
 # Heading 1
 
 Here is my text. 
@@ -13,6 +17,8 @@ Here is my text.
 
 ## Heading 2 
 
-### Heading 3 
+### Welcome to wiki
 
 Welcome to the sample wiki!
+
+[amandinescardichon@gmail.com](mailto:amandinescardichon@gmail.com)
