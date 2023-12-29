@@ -1,3 +1,5 @@
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
 # Table of Contents
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#welcome-to-wiki)
