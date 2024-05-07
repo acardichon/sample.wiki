@@ -12,7 +12,8 @@
 
 Headphones are essential tools for many college students, whether it's for studying, listening to music, or joining online lectures. However, with frequent use, headphones can accumulate dirt, sweat, and bacteria, affecting both hygiene and sound quality. Regular cleaning not only prolongs the lifespan of your headphones but also ensures a pleasant listening experience. This guide outlines simple yet effective methods to clean different types of headphones safely.
 
-1. Materials Needed:
+# Prerequisites
+
 Before you start cleaning your headphones, the following materials can be useful:
 
 - Microfiber cloth
@@ -23,5 +24,5 @@ Before you start cleaning your headphones, the following materials can be useful
 - Distilled water (optional)
 - Compressed air (optional)
 
-# Prerequisites
+
 
